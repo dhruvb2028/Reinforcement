@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(where python:*)",
+      "Bash(C:\\\\Users\\\\dhruv\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe:*)",
+      "Bash(C:/Users/dhruv/AppData/Local/Programs/Python/Python310/python.exe:*)",
+      "Bash(pkill -f \"uvicorn main:app\")",
+      "Bash(taskkill /f /im python.exe)",
+      "Bash(taskkill /pid 12345)",
+      "Bash(pip list:*)",
+      "Bash(find CloudSweep-v1:*)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(jobs:*)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :8000)",
+      "Bash(C:\\\\Users\\\\dhruv\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python:*)",
+      "Bash(C:/Users/dhruv/AppData/Local/Programs/Python/Python310/python:*)",
+      "Bash(curl -s http://localhost:8000/observation)",
+      "Bash(curl -s http://localhost:8000/state)",
+      "Bash(kill %boanfb4pr)",
+      "Bash(TASK_DESCRIPTION=\"Clean up unattached resources\" python inference.py)",
+      "Bash(timeout 3 bash:*)",
+      "Bash(TASK_DESCRIPTION=\"Clean up unattached resources\" C:/Users/dhruv/AppData/Local/Programs/Python/Python310/python.exe:*)",
+      "Bash(TASK_DESCRIPTION=\"Right-size over-provisioned instances\" C:/Users/dhruv/AppData/Local/Programs/Python/Python310/python.exe:*)",
+      "Bash(TASK_DESCRIPTION=\"Handle production idle resources\" C:/Users/dhruv/AppData/Local/Programs/Python/Python310/python.exe:*)",
+      "Bash(pkill -f \"uvicorn\")",
+      "Bash(start:*)",
+      "Bash(ping -n 5 127.0.0.1)",
+      "Bash(curl:*)",
+      "Bash(ping -n 3 127.0.0.1)",
+      "Bash(timeout 5 bash:*)",
+      "Bash(taskkill:*)",
+      "Bash(wmic process:*)"
+    ]
+  }
+}
